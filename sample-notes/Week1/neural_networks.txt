@@ -1,0 +1,7 @@
+Neural Networks Fundamentals
+
+1. A perceptron computes a weighted sum of inputs plus a bias term, then applies a non-linear activation function such as ReLU or Sigmoid.
+2. Backpropagation computes gradients of the loss function with respect to network weights using the chain rule of calculus.
+3. Gradient Descent iteratively updates parameters in the opposite direction of the gradient to minimize the loss function.
+4. Overfitting occurs when a model memorizes training data noise and generalizes poorly on unseen test data. Dropout and L2 regularization help prevent overfitting.
+5. Batch Normalization normalizes layer activations across mini-batches to stabilize and accelerate training.

@@ -1,0 +1,7 @@
+server/.env
+server/uploads/
+server/data/
+sample-notes/
+client/node_modules/
+server/node_modules/
+node_modules/

@@ -1,0 +1,31 @@
+{
+  "name": "note2quiz-ai",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Note2Quiz AI – Turn Your Notes Into Knowledge",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "fast-xml-parser": "^5.0.8",
+    "jszip": "^3.10.1",
+    "mammoth": "^1.9.0",
+    "multer": "^1.4.5-lts.1",
+    "pdfjs-dist": "^5.2.133",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
